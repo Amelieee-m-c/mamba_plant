@@ -1,0 +1,41 @@
+# --- 系統與編譯檔案 ---
+__pycache__/
+*.py[cod]
+*$py.class
+.DS_Store
+Thumbs.db
+
+# --- 虛擬環境 ---
+venv/
+.venv/
+env/
+.env/
+
+# --- 大型檔案與安裝包 (關鍵！) ---
+*.run
+*.exe
+*.msi
+*.zip
+*.tar.gz
+*.7z
+
+# --- 深度學習權重與模型 ---
+*.pth
+*.pt
+*.onnx
+*.weights
+*.ckpt
+*.h5
+*.pb
+
+# --- 數據集與輸出結果 ---
+data/
+datasets/
+runs/
+output/
+results/
+*.log
+
+# --- IDE 設定 ---
+.vscode/
+.idea/
